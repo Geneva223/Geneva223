@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good evening, I'm Geneva223
 
-<!--
-**Geneva223/Geneva223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer. Probably debugging something.
 
-Here are some ideas to get you started:
+> Computer engineering student | JavaScript & Node.js. Building useful little tools. Enjoys photography. Speaks Swedish, Spanish & a bit of Malay. 🍃 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about clean code
+- 🌱 Learning Malay and Russian
+- 🔭 Currently building a tiny web service
+- 🎯 Interested in debugging and distributed systems
+- 🔨 Building a self-hosted dashboard
+- 📚 Learning Bash and TypeScript
+- 📍 Around Houston, USA
+- debugging
+- distributed systems
+- Rust & WebAssembly
+- TypeScript & Node.js
+- Python & Django
+- Rust & Linux
+- Python & SQL
+
+_Cheers!_
